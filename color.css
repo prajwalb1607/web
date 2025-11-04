@@ -1,0 +1,41 @@
+*{
+    color: beige;
+    background-color: blueviolet;
+}
+h1{
+    color: aqua;
+    text-transform: capitalize;
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ 
+  
+}
+p{
+  
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    font-weight: 100;
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+*{
+    color: black;
+    background-color: sandybrown;
+}
+.first{
+    background-color: aliceblue;
+   
+}
+.second{
+    color: brown;
+}
+    
+#unique{
+    color: chartreuse;
+
+}
+
+
+

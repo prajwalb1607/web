@@ -1,0 +1,90 @@
+body {
+  background-color: #f0f2f5;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.main {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.text {
+  max-width: 400px;
+}
+
+#face {
+  color: #1877f2;
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+#book {
+  color: #1c1e21;
+  font-size: 22px;
+
+}
+
+#container{
+  background-color:white;
+  padding: 40px;
+  border-radius: 10px;
+  width: 400px;
+  height: 300px;
+  margin:50px 100px 200px 200px;
+  border-radius: 20px;
+ 
+}
+
+#email{
+    border-radius: 5px;
+    width: 400px;
+    height: 40px;
+    margin-bottom: 10px;
+    text-align: center;
+    font-size: 20px;
+}
+#password{
+   border-radius: 5px;
+    width: 400px;
+    height: 40px;
+    margin-bottom: 10px;
+    text-align: center;
+    font-size: 20px;
+}
+#submit{
+  border-radius: 5px;
+    width: 408px;
+    height: 45px;
+    margin-bottom: 10px;
+    text-align: center;
+    font-size: 25px;
+    background-color:blue;
+    color: #fff;
+  
+
+}
+#a{
+  text-align: center;
+  padding-left: 130px;
+}
+
+#button{
+  text-align: center;
+  border-radius: 5px;
+    width: 300px;
+    height: 40px;
+    margin-bottom: 20px;
+    margin-top: 25px;
+    margin-left: 50px;
+    text-align: center;
+    font-size: 25px;
+    background-color:green;
+    color: #fff;
+    
+}
+
